@@ -1,0 +1,13 @@
+Welcome to the rotors_simulator wiki!
+
+
+git clone git@github.com:ethz-asl/yaml_cpp_catkin.git
+
+Cannot build RotorS package #356
+https://github.com/ethz-asl/rotors_simulator/issues/356
+
+
+- git: {local-name: mav_comm, uri: 'https://github.com/ethz-asl/mav_comm.git'}
+- git: {local-name: mavlink, uri: 'https://github.com/mavlink/mavlink-gbp-release.git', version: 'upstream'}
+- git: {local-name: mavros, uri: 'https://github.com/ethz-asl/mavros.git'}
+- git: {local-name: rotors_simulator, uri: 'https://github.com/ethz-asl/rotors_simulator.git'}
