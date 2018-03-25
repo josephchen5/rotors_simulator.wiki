@@ -3,12 +3,17 @@ Welcome to the rotors_simulator wiki!
 * `sudo apt-get install ros-kinetic-rosflight` Package for interfacing to the ROSflight autopilot firmware over MAVLink
 * 安裝ethz-asl/yaml_cpp_catkin
 * `git clone https://github.com/ethz-asl/yaml_cpp_catkin.git`
-
+![1](https://github.com/josephchen5/rotors_simulator/blob/master/images/Screenshot%20from%202018-03-25%2012-56-54.png)
+![2](https://github.com/josephchen5/rotors_simulator/blob/master/images/Screenshot%20from%202018-03-25%2013-00-51.png)
 * 安裝ethz-asl/mav_comm
 * `git clone https://github.com/ethz-asl/mav_comm.git`
 * 安裝ethz-asl/mav_comm 時會出現 CMake Warning ,CMakeLists.txt 的 find_package( Eigen ) 找不到,參考https://stackoverflow.com/questions/5922016/cmake-cant-find-eigen3 修改 CMakeLists.txt
-
-
+![3](https://github.com/josephchen5/rotors_simulator/blob/master/images/Screenshot%20from%202018-03-25%2013-21-29.png)
+* 修改 ~/catkin_ws/src/mav_comm/mav_msgs/CMakeLists.txt
+* 修改後 https://github.com/josephchen5/mav_comm/blob/master/mav_msgs/CMakeLists.txt
+* 修改 ~/catkin_ws/src/mav_comm/planning_msgs/CMakeLists.txt
+* 修改後 https://github.com/josephchen5/mav_comm/blob/master/planning_msgs/CMakeLists.txt
+* 修改後安裝結果
 
 
 Cannot build RotorS package #356
