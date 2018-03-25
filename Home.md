@@ -7,6 +7,10 @@ Welcome to the rotors_simulator wiki!
 
 git clone git@github.com:ethz-asl/yaml_cpp_catkin.git
 
+* `sudo apt-get install ros-kinetic-rosflight`
+Package for interfacing to the ROSflight autopilot firmware over MAVLink
+
+
 Cannot build RotorS package #356
 https://github.com/ethz-asl/rotors_simulator/issues/356
 
