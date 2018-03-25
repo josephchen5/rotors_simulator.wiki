@@ -1,5 +1,6 @@
 Welcome to the rotors_simulator wiki!
-
+* ethz-asl/yaml_cpp_catkin
+* `git clone https://github.com/ethz-asl/yaml_cpp_catkin.git`
 
 git clone git@github.com:ethz-asl/yaml_cpp_catkin.git
 
