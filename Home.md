@@ -25,10 +25,9 @@ Welcome to the rotors_simulator wiki!
 * 修改後 https://github.com/josephchen5/rotors_simulator/blob/master/rotors_gazebo_plugins/CMakeLists.txt
 * 修改 ~/catkin_ws/src/rotors_simulator/rotors_hil_interface/CMakeLists.txt
 * 修改後 https://github.com/josephchen5/rotors_simulator/blob/master/rotors_hil_interface/CMakeLists.txt
-* 
-
-Cannot build RotorS package #356
-https://github.com/ethz-asl/rotors_simulator/issues/356
+* 目前出現的問題
+![6](https://github.com/josephchen5/rotors_simulator/blob/master/images/Screenshot%20from%202018-03-25%2022-00-20.png)
+* 可能的解法 Cannot build RotorS package #356 https://github.com/ethz-asl/rotors_simulator/issues/356
 
 
 - git: {local-name: mav_comm, uri: 'https://github.com/ethz-asl/mav_comm.git'}
