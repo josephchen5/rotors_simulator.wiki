@@ -1,4 +1,7 @@
 Welcome to the rotors_simulator wiki!
+* `sudo apt-get install ros-kinetic-desktop-full ros-kinetic-joy ros-kinetic-octomap-ros ros-kinetic-mavlink python-wstool python-catkin-tools protobuf-compiler libgoogle-glog-dev ros-kinetic-control-toolbox`
+
+
 * ethz-asl/yaml_cpp_catkin
 * `git clone https://github.com/ethz-asl/yaml_cpp_catkin.git`
 
