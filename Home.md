@@ -34,5 +34,8 @@ Welcome to the rotors_simulator wiki!
 - git: {local-name: mavlink, uri: 'https://github.com/mavlink/mavlink-gbp-release.git', version: 'upstream'}
 - git: {local-name: mavros, uri: 'https://github.com/ethz-asl/mavros.git'}
 - git: {local-name: rotors_simulator, uri: 'https://github.com/ethz-asl/rotors_simulator.git'}
-
-* 可能的解法 Cannot build RotorS package #356 https://github.com/ethz-asl/rotors_simulator/issues/356
+# ROS_quadrotor_simulator
+* 出現錯誤[ROS_quadrotor_simulator/action_controller/CMakeFiles/action_controller.dir/src/actionController.cpp.o] Error 1
+* 參考解法 https://github.com/wilselby/ROS_quadrotor_simulator/issues/16
+* `catkin_make clean`
+* `catkin_make --pkg action_controller`
