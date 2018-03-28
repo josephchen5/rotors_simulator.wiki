@@ -1,4 +1,8 @@
 Welcome to the rotors_simulator wiki!
+
+* sudo apt-get install python-pip
+* sudo pip install future
+
 * `sudo apt-get install ros-kinetic-desktop-full ros-kinetic-joy ros-kinetic-octomap-ros ros-kinetic-mavlink python-wstool python-catkin-tools protobuf-compiler libgoogle-glog-dev ros-kinetic-control-toolbox`
 * `sudo apt-get install ros-kinetic-rosflight` Package for interfacing to the ROSflight autopilot firmware over MAVLink
 ## 安裝 ethz-asl/glog_catkin
